@@ -1,6 +1,6 @@
 # UET.AI2010 - tuan7 (Thực hành tài liệu tuần 7)
 
-- **Người thực hiện:** Đoàn Hồng Nam
+- **Người thực hiện:** Doãn Hồng Nam
 - **Cấu trúc thư mục:**
   - `code/`: chứa 15 file thực hành từ `01_linreg.py` đến `15_iris_demo.py`
   - `data/`: chứa các tập dữ liệu CSV (`diem_thi.csv`, `khach_hang.csv`, `iris.csv`)
